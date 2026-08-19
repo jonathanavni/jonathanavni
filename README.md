@@ -4,6 +4,7 @@ Product leader and AI builder. 13+ years shipping developer APIs and payments in
 
 ## What I'm building
 
+- [sigildex](https://github.com/sigildex/sigildex): approval records for AI agent skills. A local CLI (lock, check, diff) that records the exact bytes of a skill a human approved and flags when the installed copy drifts. [sigildex.ai](https://sigildex.ai) · [launch lessons](https://jonathanavni.com/blog/lessons-from-launching-sigildex)
 - [tinychat](https://github.com/jonathanavni/tinychat): a 561M-parameter LLM trained from scratch for about $95. Tokenizer, pretraining, finetuning, deployment. [Live demo](https://tinychat-two.vercel.app)
 - [tinybrain](https://github.com/jonathanavni/tinybrain): an AI service that earns and spends money on its own via the x402 payment protocol. It charges a penny per query and pays smarter models for help on harder questions. [Live demo](https://tinybrain.vercel.app)
 - [deep-research-agent](https://github.com/jonathanavni/deep-research-agent): a LangGraph research agent with planning, sub-agent delegation, and human-in-the-loop approval
